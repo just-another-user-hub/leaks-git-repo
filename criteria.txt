@@ -1,0 +1,3 @@
+After sampling, I will manually review the list that has been created for projects that are clearly not academic. I will justify the exclusion by the content of the repository in question.
+Findings inside crawled or scraped third-party content (saved web pages, API responses, datasets) were classified as false positives, since the credentials are not the repository author's own.
+Real-looking keys in live-configurations that had a placeholder declaring they were a template were flagged as unclear.
